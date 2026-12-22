@@ -2,7 +2,7 @@
 
 A Christmas surprise: a login, a tree that builds itself, five photos on fairy lights, and a letter.
 
-**Keep this project private.** It holds personal photos and a personal letter, and the login only hides them, it does not protect them.
+The login is only for fun. It does not protect the photos or the letter.
 
 - `index.html` is the finished site in one file. Open it in any browser.
 - To change the names, passwords, captions or letter, edit the "EDIT THIS PART" block at the top of `src/page.html`.
