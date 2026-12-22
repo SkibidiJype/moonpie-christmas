@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2b0618">
+<title>For my Moonpie</title>
+<script>
+/* ============ EDIT THIS PART ============ */
+window.CARD = {
+  names: ["Mia", "Mae", "Pareja"],          // any of these, or all together
+  passwords: ["Bonbon", "Kent"],            // capitals don't matter
+  hint: "Password hint: My brother's nickname or first name",
+  secondHint: "Think of my brother. What do we call him?",
+  greetingName: "My Moonpie!",
+  letterStart: "Hello there, my Moonpie!",
+  // Leave an empty line between paragraphs.
+  letter: `
+It still surprises me, in the best way, that we actually made it here to Christmas. Looking back, that one risk I took was easily the best gamble I made all year, and I’m grateful the odds fell in our favor because it led us right back to each other. I know we were both fighting our own battles, and the weight of them is mostly what pulled us apart. Even so, I want to promise you this: whatever comes next, I’m not going anywhere when life gets heavy.
+
+I genuinely admire your strength and the way you quietly hold everything together on your own. I’ll admit it, pissed me off sometimes, mostly because I wanted so badly to lighten your load, but I’ve outgrown that impatience. I understand it now because I used to be the exact same way, carrying everything alone until it wore me down. You never have to put up a tough front with me. We all have vulnerabilities we try hard to keep hidden, so around me, you’re always allowed to let your guard down, vent when you need to, and lean on me whenever things get to be too much.
+
+I still think about the day you told me about the organization you joined, and I honestly couldn’t have been prouder of you. Watching you slowly step beyond your comfort zone and grow into yourself genuinely means a lot to me. There is so much real potential in you, and I hope you never hold yourself back from seeing just how far it can take you. You’re far too smart and pretty to let insecurity make you doubt yourself (ikaw nagud na.) So stop doing that, or else I’ll actually be mad. Kidding aside, you’re remarkable in ways you probably don’t even notice, and I’ve been lucky enough to witness that. If you can stay that locked in for 20 episodes of BL in a single day, real life is light work, just save a tiny bit of that obsession for me too alright, moonpie? HAHAHAHA. Just keep going with your goofy ahh personality, and maybe your nasty, in-heat side sometimes HAHAHAHAHA.
+
+Your BL addiction may be questionable, but my affection for you is unquestionable. Merry Christmas to you, my beloved Moonpie! 😙
+`,
+  signature: "",                            // for example "Love, ..."; empty means no signature line
+  // The photos on the fairy lights: one caption for each of the five, in order.
+  photos: [
+    {caption: "Goofy ahh"},
+    {caption: "You may not like this but this one defines the real you"},
+    {caption: "Pretty Moonpiee"},
+    {caption: "Miniega"},
+    {caption: "......"}
+  ]
+};
+/* ======================================== */
+</script>
+<style>
+/*FONTS*/
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;height:100%;background:#33051c;color:#fff0ea;font:500 16px/1.5 Figtree,sans-serif;overflow:hidden}
+#sky{position:fixed;inset:0;width:100%;height:100%;display:block}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid #ffd27a;outline-offset:3px}
+main{position:fixed;inset:0;}
+#gate{position:absolute;inset:0;overflow:hidden auto;display:grid;place-items:center}
+.wrap{--w:min(112vw,540px,72vh);--w:min(112vw,540px,72svh);width:var(--w);margin:auto calc(50vw - var(--w)/2);text-align:center;justify-self:start}
+h1{font:400 min(6.9vw,calc(var(--w)*.074),40px)/1.15 'Berkshire Swash',serif;margin:0 0 14px;text-shadow:0 2px 16px #2b0618,0 0 5px #2b0618}
+.heart{position:relative;width:var(--w);height:calc(var(--w)*.93);animation:beat 2.6s ease-in-out infinite}
+.heart>svg:first-child{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 24px 40px #16000bcc)}
+label{position:absolute;left:50%;translate:-50% 0;display:flex;align-items:center;height:44px;padding:0 16px;border-radius:99px;border:1.5px solid #fff0eacc;text-align:left;text-shadow:0 1px 5px #4a0016}
+.f1{top:57%;width:60%}.f2{top:calc(57% + 50px);width:49%}
+label:focus-within{outline:3px solid #ffd27a;outline-offset:1px}
+label span{flex:none;margin-right:8px;font-size:14px;font-weight:700}
+input{flex:1;min-width:0;border:0;background:none;outline:0;height:100%;font-size:16px;font-weight:700;text-shadow:inherit}
+#go{position:absolute;left:50%;translate:-50% 0;top:calc(57% + 101px);border:0;height:44px;padding:0 26px;border-radius:99px;background:#fff0ea;color:#8d0527;font-weight:700;box-shadow:0 6px 16px #3d0016a0}
+#locket{position:absolute;left:73%;top:69%;width:max(112px,25%);transform-origin:50% 0;animation:swing 3.4s ease-in-out infinite;filter:drop-shadow(0 8px 12px #16000bb0);transition:scale .45s cubic-bezier(.3,1.7,.5,1);pointer-events:none}
+#foot{position:relative;margin:34px auto 0;width:min(88vw,400px);min-height:62px}
+#hint{margin:0;text-wrap:balance;text-shadow:0 1px 10px #2b0618,0 0 4px #2b0618,0 0 4px #2b0618}
+#say{display:none;position:relative;margin:0;padding:12px 18px;border-radius:18px;background:#fff0ea;color:#7a0a2b;font-weight:700;text-wrap:balance}
+#say:before{content:"";position:absolute;right:52px;top:-13px;border:7px solid transparent;border-bottom-color:#fff0ea}
+.said #say{display:block}.said #hint{display:none}.said #locket{scale:1.28}
+.said #foot{margin-top:62px}
+.no .heart{animation:shake .45s}
+.open .heart{animation:burst .85s cubic-bezier(.5,-.4,.7,1) forwards}.open #foot,.open h1{opacity:0;transition:.3s}
+#greet{position:absolute;left:7vw;top:50%;width:46vw;transform:translateY(-54%);pointer-events:none}
+#greet h2{margin:0;font:400 clamp(56px,8.4vw,136px)/.98 'Berkshire Swash',serif;text-wrap:balance;text-shadow:0 4px 34px #2b0618}
+#greet h2 span{display:block;animation:rise 1.1s cubic-bezier(.2,.8,.2,1) both}
+#greet h2 span:nth-child(2){animation-delay:.25s}
+#greet #who{animation-delay:.75s;color:#ff6b98;font-size:.94em;white-space:nowrap}
+#dock{position:absolute;left:7vw;bottom:max(5vh,env(safe-area-inset-bottom));display:flex;gap:26px;animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+#dock button{display:flex;align-items:center;gap:14px;background:none;border:0;padding:6px;font-weight:700;font-size:18px;text-align:left;border-radius:12px;text-shadow:0 1px 10px #2b0618,0 0 4px #2b0618}
+#dock svg{height:84px;flex:none;filter:drop-shadow(0 10px 16px #16000b99)}#dock #env svg{height:58px}#openbtn svg{transform-origin:50% 8%;animation:nudge 2.8s 1.2s ease-in-out infinite}
+#show{width:100vw;height:100vh;height:100dvh;max-height:none;margin:0;overflow:hidden;color:#fff0ea}#show[open]{animation:none}#string{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+#cap{position:absolute;left:0;right:0;top:max(1.6vh,env(safe-area-inset-top));height:14vh;pointer-events:none;transition:opacity .3s}#cap p{position:absolute;inset:0;margin:0 auto;padding:0 6vw;max-width:900px;align-content:center;text-align:center;text-wrap:balance;font:400 clamp(25px,min(7.2vw,5.4vh),46px)/1.15 'Berkshire Swash',serif;text-shadow:0 2px 18px #1c0310,0 0 6px #1c0310,0 0 2px #1c0310}
+#cap .long{font-size:clamp(21px,min(6vw,4.4vh),40px)}#cap .dots{font-size:clamp(44px,13vw,72px);line-height:.6;letter-spacing:.12em}#cap span{display:inline-block;animation:word .8s cubic-bezier(.16,1,.3,1) both}#cap .off{animation:away .4s ease-in both}
+#nav{display:flex;align-items:center;justify-content:center;gap:12px;min-height:48px;position:absolute;left:0;right:0;bottom:max(4.5vh,env(safe-area-inset-bottom));transition:opacity .3s;animation:rise .8s .5s both}#count{min-width:46px;white-space:nowrap;text-align:center;color:#fff0ea}
+#nav button{height:48px;padding:0 22px;white-space:nowrap;border-radius:99px;border:0;background:#fff0ea;color:#8d0527;font-weight:700}#nav #back{background:none;color:#fff0ea;box-shadow:inset 0 0 0 1.5px #ffb3c4}
+#nav #release{background:linear-gradient(#ffd977,#ffb01f);color:#5a1208;animation:glow 1.8s ease-in-out infinite}
+#show.closing #nav{animation:none}#show.closing #nav,#show.closing #cap{opacity:0}
+#fly{position:fixed;inset:0;display:grid;place-items:center;background:#1c0310a8;z-index:5}#fly svg{width:min(62vw,300px);filter:drop-shadow(0 0 40px #ffb3c4aa);animation:release 1.9s cubic-bezier(.3,.8,.3,1) both}
+body:has(dialog[open]) #dock{visibility:hidden}#greet{transition:opacity .5s}body:has(#show[open]:not(.closing)) #greet{opacity:0}
+dialog{border:0;padding:0;margin:auto;width:min(92vw,600px);max-width:none;max-height:88vh;max-height:88dvh;background:none;overflow:visible;color:#46162a}
+#pic{width:min(92vw,560px,80vh);text-align:center}#pic svg{display:block;width:100%;overflow:visible;filter:drop-shadow(0 24px 40px #12000a)}
+#pic div{display:flex;justify-content:center;gap:12px;margin-top:22px}#pic button{height:46px;padding:0 24px;border-radius:99px;border:0;background:#fff0ea;color:#8d0527;font-weight:700}#pic #shut{background:#2b0618cc;color:#fff0ea;box-shadow:inset 0 0 0 1.5px #ffb3c4}
+dialog::backdrop{background:#24021499;animation:fade .5s}
+dialog[open]{animation:unfold .8s cubic-bezier(.2,.9,.25,1) both}
+.paper{position:relative;max-height:88vh;max-height:88dvh;overflow:auto;background:#fff6ee;border-radius:6px;padding:clamp(34px,8vw,60px) clamp(26px,8vw,60px) 30px;font:400 clamp(18px,4.6vw,21px)/1.65 Kalam,cursive;box-shadow:0 30px 70px #12000a}
+.paper h3{font:400 clamp(32px,8vw,42px)/1.1 'Berkshire Swash',serif;color:#b80d38;margin:0 0 .6em}
+.paper p{margin:0 0 1em;white-space:pre-line;overflow-wrap:anywhere}
+#sign{font:400 27px/1.2 'Berkshire Swash',serif;color:#b80d38;margin-top:1.2em}
+dialog[open] #body p,dialog[open] #sign{animation:rise .9s calc(.35s + var(--i)*.45s) both}
+#close{display:block;margin:20px 0 0 auto;border:0;background:#b80d38;color:#fff6ee;font:700 15px Figtree;height:44px;padding:0 22px;border-radius:99px}
+input:focus-visible{outline:0}
+@media(max-aspect-ratio:1/1){
+ #locket{left:63.5%;top:75%}#foot{margin-top:56px}.said #foot{margin-top:92px}
+ #greet{left:0;right:0;width:auto;top:max(66px,8vh);transform:none;text-align:center}
+ #greet h2{font-size:clamp(38px,11.6vw,84px)}#greet h2 span{display:inline-block}#greet #who{display:block;margin-top:-2px;font-size:1.25em}
+ #dock{left:0;right:0;justify-content:center;gap:10px;bottom:max(2.5vh,env(safe-area-inset-bottom))}#dock svg{height:72px}#dock #env svg{height:44px}#dock button{font-size:16px;gap:10px}#dock:has(#env:not([hidden])) button{font-size:14px;max-width:46vw}
+}
+@keyframes swing{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@keyframes beat{0%,28%,100%{transform:scale(1)}8%{transform:scale(1.025)}18%{transform:scale(1.005)}22%{transform:scale(1.018)}}
+@keyframes shake{20%,60%{transform:translateX(-12px) rotate(-1.5deg)}40%,80%{transform:translateX(12px) rotate(1.5deg)}}
+@keyframes burst{to{transform:scale(1.9);opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes unfold{from{opacity:0;transform:translateY(40vh) scale(.5) rotate(-5deg)}}
+@keyframes word{from{opacity:0;transform:translateY(.8em) rotate(4deg)}}@keyframes away{to{opacity:0;transform:translateY(-18px)}}
+@keyframes glow{50%{box-shadow:0 0 30px #ffcf6b}}
+@keyframes release{0%{transform:translateY(55vh) scale(.2) rotate(-25deg);opacity:0}45%{transform:none;opacity:1}60%{transform:rotate(-5deg)}70%{transform:rotate(5deg)}80%{transform:none;opacity:1}100%{transform:scale(1.7);opacity:0}}
+@keyframes nudge{0%,80%,100%{transform:none}86%{transform:rotate(-5deg) translateY(-4px)}93%{transform:rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){*,::backdrop{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important}}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<main>
+<section id="gate"><form class="wrap" id="form" autocomplete="off">
+ <h1>What’s my Moonpie’s name?</h1>
+ <div class="heart">
+  <svg viewBox="0 0 540 502" aria-hidden="true"><defs><radialGradient id="g" cx=".5" cy=".35" r=".8"><stop stop-color="#6a3038"/><stop offset="1" stop-color="#3a1420"/></radialGradient><linearGradient id="h" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="f" x2="0" y2="1"><stop offset=".46" stop-color="#6d0322" stop-opacity="0"/><stop offset=".64" stop-color="#6d0322" stop-opacity=".62"/><stop offset="1" stop-color="#6d0322" stop-opacity=".9"/></linearGradient><clipPath id="c"><path d="M270 494C190 420 10 320 10 160C10 65 78 10 146 10C205 10 250 44 270 92C290 44 335 10 394 10C462 10 530 65 530 160C530 320 350 420 270 494Z"/></clipPath></defs>
+  <path d="M270 494C190 420 10 320 10 160C10 65 78 10 146 10C205 10 250 44 270 92C290 44 335 10 394 10C462 10 530 65 530 160C530 320 350 420 270 494Z" fill="url(#g)"/><g clip-path="url(#c)"><image id="side" x="-302" y="-181" width="454" height="605" transform="translate(450 163) rotate(-14)"/><image id="face" x="-4" y="6" width="524" height="480" style="filter:drop-shadow(3px 0 9px #2b0618b0)"/><rect width="540" height="502" fill="url(#f)"/></g>
+  <path d="M270 494C190 420 10 320 10 160C10 65 78 10 146 10C205 10 250 44 270 92C290 44 335 10 394 10C462 10 530 65 530 160C530 320 350 420 270 494Z" fill="none" stroke="#ffd3dc" stroke-width="5"/>
+  <path d="M28 150C30 80 82 30 140 26C108 40 52 74 28 150Z" fill="url(#h)"/><path d="M420 24C466 32 506 66 512 124C496 76 462 42 420 24Z" fill="url(#h)"/></svg>
+  <label class="f1"><span>Name:</span><input id="name" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="next"></label>
+  <label class="f2"><span>Password:</span><input id="pass" type="password" autocomplete="off" enterkeyhint="go"></label>
+  <button id="go">Let me in</button>
+  <svg id="locket" viewBox="0 0 150 190" aria-hidden="true"><defs><clipPath id="lc"><path d="M270 494C190 420 10 320 10 160C10 65 78 10 146 10C205 10 250 44 270 92C290 44 335 10 394 10C462 10 530 65 530 160C530 320 350 420 270 494Z" transform="translate(8 52) scale(.248)"/></clipPath></defs><path d="M75 0V72" stroke="#ffd27a" stroke-width="2.5" stroke-dasharray="5 3"/><circle cx="75" cy="66" r="6" fill="none" stroke="#ffd27a" stroke-width="3"/><image id="lock" x="8" y="51" width="134" height="128" preserveAspectRatio="xMidYMid slice" clip-path="url(#lc)"/><path d="M270 494C190 420 10 320 10 160C10 65 78 10 146 10C205 10 250 44 270 92C290 44 335 10 394 10C462 10 530 65 530 160C530 320 350 420 270 494Z" transform="translate(8 52) scale(.248)" fill="none" stroke="#ffd27a" stroke-width="18"/></svg>
+ </div>
+ <div id="foot"><p id="hint"></p><p id="say" role="status"></p></div>
+</form></section>
+<section id="greet" hidden><h2><span>Merry</span> <span>Christmas,</span> <span id="who"></span></h2></section>
+<div id="dock" hidden><button id="openbtn"><svg viewBox="0 0 84 100" aria-hidden="true"><path d="M0 7Q42 19 84 7" fill="none" stroke="#1a0a0c" stroke-width="2.4"/><g fill="#ffb84d" opacity=".35"><circle cx="10" cy="14" r="8"/><circle cx="26" cy="18" r="8"/><circle cx="58" cy="18" r="8"/><circle cx="74" cy="14" r="8"/></g><g transform="rotate(-3 42 14)"><rect x="13" y="17" width="58" height="80" rx="1.5" fill="#fffaf4"/><image id="mini" x="17" y="21" width="50" height="60" preserveAspectRatio="xMidYMid slice"/><path d="M42 94C37 90 35 88 35 85.500C35 82.600 40 82.600 42 85C44 82.600 49 82.600 49 85.500C49 88 47 90 42 94Z" fill="#8b2fc9"/><rect x="38.500" y="8" width="7" height="18" rx="1.500" fill="#d99c62"/></g><g fill="#fff3d0"><ellipse cx="10" cy="14" rx="2.200" ry="3.200"/><ellipse cx="26" cy="18" rx="2.200" ry="3.200"/><ellipse cx="58" cy="18" rx="2.200" ry="3.200"/><ellipse cx="74" cy="14" rx="2.200" ry="3.200"/></g></svg><span id="opentxt">See the photos</span></button><button id="env" hidden><svg viewBox="0 0 120 84" aria-hidden="true"><rect x="2" y="2" width="116" height="80" rx="6" fill="#fff0ea"/><path d="M4 80L46 42M116 80L74 42" stroke="#e8bfc4" stroke-width="2"/><path d="M3 5L60 52L117 5" fill="#ffe0dd" stroke="#e8bfc4" stroke-width="2"/><path d="M60 66C50 57 42 51 42 42C42 31 56 30 60 39C64 30 78 31 78 42C78 51 70 57 60 66Z" fill="#cf0c3b"/></svg><span>Read the letter again</span></button></div>
+<div id="fly" hidden aria-hidden="true"><svg viewBox="0 0 120 84" aria-hidden="true"><rect x="2" y="2" width="116" height="80" rx="6" fill="#fff0ea"/><path d="M4 80L46 42M116 80L74 42" stroke="#e8bfc4" stroke-width="2"/><path d="M3 5L60 52L117 5" fill="#ffe0dd" stroke="#e8bfc4" stroke-width="2"/><path d="M60 66C50 57 42 51 42 42C42 31 56 30 60 39C64 30 78 31 78 42C78 51 70 57 60 66Z" fill="#cf0c3b"/></svg></div>
+</main>
+<dialog id="show" aria-label="Photos on a string of lights"><canvas id="string" aria-hidden="true"></canvas><div id="cap" aria-live="polite"></div><div id="nav"><button id="back">Close</button><span id="count"></span><button id="next">Next</button><button id="release">Release the letter</button></div></dialog>
+<dialog id="letter" aria-labelledby="dear"><div class="paper" tabindex="-1"><h3 id="dear"></h3><div id="body"></div><p id="sign"></p><button id="close">Back to the tree</button></div></dialog>
+<script>/*PHOTOS*/</script>
+<script>/*JS*/</script>
+</body>
+</html>
