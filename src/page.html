@@ -6,6 +6,11 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#2b0618">
 <title>For my Moonpie</title>
+<meta name="description" content="A little Christmas surprise, made just for you. Turn your sound on!">
+<meta property="og:type" content="website"><meta property="og:url" content="https://skibidijype.github.io/moonpie-christmas/"><meta property="og:title" content="For my Moonpie">
+<meta property="og:description" content="A little Christmas surprise, made just for you. Turn your sound on!">
+<meta property="og:image" content="https://skibidijype.github.io/moonpie-christmas/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/*ICON*/"><link rel="apple-touch-icon" href="/*ICON*/">
 <script>
 /* ============ EDIT THIS PART ============ */
 window.CARD = {
@@ -97,9 +102,14 @@ dialog[open] #body p,dialog[open] #sign{animation:rise .9s calc(.35s + var(--i)*
 input:focus-visible{outline:0}
 @media(max-aspect-ratio:1/1){
  #locket{left:63.5%;top:75%}#foot{margin-top:56px}.said #foot{margin-top:92px}
- #greet{left:0;right:0;width:auto;top:max(66px,8vh);transform:none;text-align:center}
+ #greet{left:0;right:0;width:auto;top:max(26px,5vh,env(safe-area-inset-top));transform:none;text-align:center}
  #greet h2{font-size:clamp(38px,11.6vw,84px)}#greet h2 span{display:inline-block}#greet #who{display:block;margin-top:-2px;font-size:1.25em}
  #dock{left:0;right:0;justify-content:center;gap:10px;bottom:max(2.5vh,env(safe-area-inset-bottom))}#dock svg{height:72px}#dock #env svg{height:44px}#dock button{font-size:16px;gap:10px}#dock:has(#env:not([hidden])) button{font-size:14px;max-width:46vw}
+}
+@media(max-width:360px){#nav{gap:7px}#nav button{padding:0 14px}#dock button{padding:4px}}
+@media(min-aspect-ratio:1/1) and (max-height:540px){ /* a phone held sideways */
+ .wrap{--w:min(74svh,540px);padding:8px 0}h1{margin-bottom:8px}#locket{width:76px;left:80%}#foot,.said #foot{margin-top:30px}
+ #greet{top:41%}#greet h2{font-size:clamp(34px,15vh,72px)}#dock{bottom:max(3vh,env(safe-area-inset-bottom));gap:16px}#dock svg{height:62px}#dock #env svg{height:42px}#dock button{font-size:15px;gap:9px;padding:3px}#nav{bottom:max(2vh,env(safe-area-inset-bottom))}
 }
 @keyframes swing{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
 @keyframes beat{0%,28%,100%{transform:scale(1)}8%{transform:scale(1.025)}18%{transform:scale(1.005)}22%{transform:scale(1.018)}}

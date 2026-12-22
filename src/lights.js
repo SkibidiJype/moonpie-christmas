@@ -6,7 +6,7 @@ const glow = c => paint(96, 96, x => { const g = x.createRadialGradient(48, 48, 
 
 export async function createLights(canvas, {photos, calm}) {
   const x = canvas.getContext('2d'), L = photos.length, warm = [glow('#ffb84d'), glow('#ffd58a')], M = 26;
-  const P = await Promise.all(photos.map(async (s, i) => { const im = new Image(); im.src = s; await im.decode(); return paint(704, 880, g => { g.imageSmoothingQuality = 'high'; g.drawImage(im, 0, 0, 704, 880); }); }));
+  const P = await Promise.all(photos.map(async (s, i) => { const im = new Image(); im.src = s; await im.decode().catch(() => im.complete || new Promise(r => { im.onload = im.onerror = r; })); return paint(704, 880, g => { g.imageSmoothingQuality = 'high'; g.drawImage(im, 0, 0, 704, 880); }); }));
   let W, H, d, pw, ph, gap, top, cards = [], running = false, last = 0, age = 0, born = 0, leaving = 0, to = 0, p = 0, v = 0, held = null, old = 0, moved = 0; const an = Array(L).fill(0), av = Array(L).fill(0);
   function size() {
     W = canvas.clientWidth || innerWidth; H = canvas.clientHeight || innerHeight; d = Math.min(devicePixelRatio || 1, 2); canvas.width = Math.round(W * d); canvas.height = Math.round(H * d);

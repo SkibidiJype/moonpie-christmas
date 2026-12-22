@@ -18,8 +18,9 @@ function audio() { if (sound) return; try { if (navigator.audioSession) navigato
 const wake = () => { if (sound && !document.hidden && sound.ac.state !== 'running') sound.ac.resume().catch(() => {}); }, play = name => sound?.play(name);
 document.addEventListener('visibilitychange', () => { if (document.hidden) sound?.ac.suspend(); else wake(); }); addEventListener('pointerup', wake); // quiet while she is in another app, back when she returns
 
-let miss = 0;
-function no(msg, el) { play('wrong'); $('say').textContent = msg; $('gate').classList.add('said'); $('gate').classList.remove('no'); void $('gate').offsetWidth; $('gate').classList.add('no'); el.focus(); el.select(); }
+let miss = 0; const touch = matchMedia('(pointer: coarse)').matches;
+function no(msg, el) { play('wrong'); $('say').textContent = msg; $('gate').classList.add('said'); $('gate').classList.remove('no'); void $('gate').offsetWidth; $('gate').classList.add('no'); if (touch) document.activeElement.blur(); else { el.focus(); el.select(); } $('say').scrollIntoView({block: 'nearest'}); } // on a phone the keyboard closes, so it can't cover the message
+for (const i of [$('name'), $('pass')]) i.addEventListener('focus', () => i.select());
 $('form').addEventListener('submit', async ev => {
   ev.preventDefault(); audio();
   const words = clean($('name').value).split(' ').filter(Boolean), ok = C.names.join(' ').toLowerCase().split(/\s+/);
@@ -64,11 +65,12 @@ show.addEventListener('close', () => { S.stop(); if (!letting) scene?.quiet(fals
 
 // ---- releasing the letter ----
 const dlg = $('letter'); let letting = false;
+function read() { if (dlg.open) return; dlg.showModal(); dlg.querySelector('.paper').scrollTop = 0; play('letter'); scene?.quiet(true); } // always starts at the top
 $('release').addEventListener('click', async () => {
   if (letting) return; letting = true; await shut(true);
-  $('fly').hidden = false; play('release'); await wait(calm ? 300 : 1900); $('fly').hidden = true; letting = false; $('env').hidden = false; $('opentxt').textContent = 'See the photos again'; dlg.showModal(); play('letter');
+  $('fly').hidden = false; play('release'); await wait(calm ? 300 : 1900); $('fly').hidden = true; letting = false; $('env').hidden = false; $('opentxt').textContent = 'See the photos again'; read();
 });
-$('env').addEventListener('click', () => { dlg.showModal(); play('letter'); scene?.quiet(true); });
+$('env').addEventListener('click', read);
 $('close').addEventListener('click', () => dlg.close());
 dlg.addEventListener('close', () => { play('fold'); scene?.quiet(false); });
 dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
